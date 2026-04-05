@@ -29,4 +29,4 @@ Toma una carpeta con archivos mezclados y los ordena asi:
 
 ## Autor
 
-Tu Nombre - aprendiendo Python un proyecto a la vez
+Zoraida Vega - aprendiendo Python un proyecto a la vez!
